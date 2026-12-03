@@ -112,7 +112,7 @@ El dataset se encuentra incluido en este repositorio para facilitar la reproducc
 
 Universidad Nacional Abierta y a Distancia — UNAD
 
-Curso: [Nombre del curso]
+Curso: [Programacion para el analisis de datos]
 
 Actividad académica: Desarrollo de dashboard interactivo
 
